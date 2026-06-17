@@ -1,0 +1,13 @@
+DIRECTOR,DISPONIBLE,DURACION,FECHAESTRENO,GENERO,ID,PAIS,TITULO
+Francis Ford Coppola,true,175,1972-03-24,Drama,1,EEUU,El Padrino
+Bong Joon-ho,true,132,2019-05-30,Thriller,2,Corea,Parásitos
+Christopher Nolan,false,169,2014-11-07,CienciaFiccion,3,EEUU,Interstellar
+Damien Chazelle,true,128,2016-12-09,Romance,4,EEUU,La La Land
+Jean-Pierre Jeunet,false,122,2001-04-25,Romance,5,Francia,Amélie
+Coen Brothers,true,117,1998-03-06,Comedia,6,EEUU,El Gran Lebowski
+Park Chan-wook,true,120,2003-11-21,Thriller,7,Corea,Oldboy
+Christopher Nolan,true,148,2010-07-16,CienciaFiccion,8,EEUU,Inception
+Olivier Nakache,false,112,2011-11-02,Drama,9,Francia,Intocable
+Pedro Almodóvar,true,101,1999-04-16,Drama,10,España,Todo sobre mi madre
+Guillermo del Toro,true,118,2006-10-11,Fantasia,11,España,El laberinto del fauno
+Damien Chazelle,false,107,2014-10-10,Drama,12,EEUU,Whiplash

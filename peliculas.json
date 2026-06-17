@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "titulo": "El Padrino",
+    "director": "Francis Ford Coppola",
+    "genero": "Drama",
+    "pais": "EEUU",
+    "duracion": 175,
+    "fechaEstreno": "1972-03-24",
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "titulo": "Parásitos",
+    "director": "Bong Joon-ho",
+    "genero": "Thriller",
+    "pais": "Corea",
+    "duracion": 132,
+    "fechaEstreno": "2019-05-30",
+    "disponible": true
+  },
+  {
+    "id": 3,
+    "titulo": "Interstellar",
+    "director": "Christopher Nolan",
+    "genero": "CienciaFiccion",
+    "pais": "EEUU",
+    "duracion": 169,
+    "fechaEstreno": "2014-11-07",
+    "disponible": false
+  },
+  {
+    "id": 4,
+    "titulo": "La La Land",
+    "director": "Damien Chazelle",
+    "genero": "Romance",
+    "pais": "EEUU",
+    "duracion": 128,
+    "fechaEstreno": "2016-12-09",
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "titulo": "Amélie",
+    "director": "Jean-Pierre Jeunet",
+    "genero": "Romance",
+    "pais": "Francia",
+    "duracion": 122,
+    "fechaEstreno": "2001-04-25",
+    "disponible": false
+  },
+  {
+    "id": 6,
+    "titulo": "El Gran Lebowski",
+    "director": "Coen Brothers",
+    "genero": "Comedia",
+    "pais": "EEUU",
+    "duracion": 117,
+    "fechaEstreno": "1998-03-06",
+    "disponible": true
+  },
+  {
+    "id": 7,
+    "titulo": "Oldboy",
+    "director": "Park Chan-wook",
+    "genero": "Thriller",
+    "pais": "Corea",
+    "duracion": 120,
+    "fechaEstreno": "2003-11-21",
+    "disponible": true
+  },
+  {
+    "id": 8,
+    "titulo": "Inception",
+    "director": "Christopher Nolan",
+    "genero": "CienciaFiccion",
+    "pais": "EEUU",
+    "duracion": 148,
+    "fechaEstreno": "2010-07-16",
+    "disponible": true
+  },
+  {
+    "id": 9,
+    "titulo": "Intocable",
+    "director": "Olivier Nakache",
+    "genero": "Drama",
+    "pais": "Francia",
+    "duracion": 112,
+    "fechaEstreno": "2011-11-02",
+    "disponible": false
+  },
+  {
+    "id": 10,
+    "titulo": "Todo sobre mi madre",
+    "director": "Pedro Almodóvar",
+    "genero": "Drama",
+    "pais": "España",
+    "duracion": 101,
+    "fechaEstreno": "1999-04-16",
+    "disponible": true
+  },
+  {
+    "id": 11,
+    "titulo": "El laberinto del fauno",
+    "director": "Guillermo del Toro",
+    "genero": "Fantasia",
+    "pais": "España",
+    "duracion": 118,
+    "fechaEstreno": "2006-10-11",
+    "disponible": true
+  },
+  {
+    "id": 12,
+    "titulo": "Whiplash",
+    "director": "Damien Chazelle",
+    "genero": "Drama",
+    "pais": "EEUU",
+    "duracion": 107,
+    "fechaEstreno": "2014-10-10",
+    "disponible": false
+  }
+]

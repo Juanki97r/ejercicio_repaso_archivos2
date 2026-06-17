@@ -1,0 +1,13 @@
+id,titulo,director,genero,pais,duracion,fechaEstreno,disponible
+1,El Padrino,Francis Ford Coppola,Drama,EEUU,175,1972-03-24,true
+2,Parásitos,Bong Joon-ho,Thriller,Corea,132,2019-05-30,true
+3,Interstellar,Christopher Nolan,CienciaFiccion,EEUU,169,2014-11-07,false
+4,La La Land,Damien Chazelle,Romance,EEUU,128,2016-12-09,true
+5,Amélie,Jean-Pierre Jeunet,Romance,Francia,122,2001-04-25,false
+6,El Gran Lebowski,Coen Brothers,Comedia,EEUU,117,1998-03-06,true
+7,Oldboy,Park Chan-wook,Thriller,Corea,120,2003-11-21,true
+8,Inception,Christopher Nolan,CienciaFiccion,EEUU,148,2010-07-16,true
+9,Intocable,Olivier Nakache,Drama,Francia,112,2011-11-02,false
+10,Todo sobre mi madre,Pedro Almodóvar,Drama,España,101,1999-04-16,true
+11,El laberinto del fauno,Guillermo del Toro,Fantasia,España,118,2006-10-11,true
+12,Whiplash,Damien Chazelle,Drama,EEUU,107,2014-10-10,false
