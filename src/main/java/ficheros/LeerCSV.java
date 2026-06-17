@@ -1,7 +1,10 @@
 package ficheros;
 
+import java.io.FileInputStream;
 import java.io.FileReader;
 import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.Reader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
@@ -33,4 +36,12 @@ public class LeerCSV {
         return listaPeliculas;
 
     }
+     // POR SI HACE FALTA QUE NO SE RAYE CON LAS TILDES Y LAS Ñ USAR ESTE CONSTRUCTOR CON EL UTF_8
+    // try (Reader reader = new InputStreamReader(new FileInputStream(ruta), StandardCharsets.UTF_8)) {
+    // CsvToBean<Pelicula> csvToBean = new CsvToBeanBuilder<Pelicula>(reader)
+    //         .withType(Pelicula.class)
+    //         .withIgnoreLeadingWhiteSpace(true)
+    //         .build();
+    //   return csvToBean.parse();
 }
+
